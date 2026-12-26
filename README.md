@@ -1,6 +1,6 @@
 # Product Management - JDBC CRUD
 
-A small Java practice program, based on a course example, that adds, reads, updates and deletes a product record in MySQL.
+A small Java practice program, based on a CRUDE Program that adds, reads, updates and deletes a product record in MySQL.
 
 ## Concepts used
 Java, JDBC, MySQL, PreparedStatement, try-with-resources, exception handling
